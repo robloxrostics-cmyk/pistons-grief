@@ -1,0 +1,15 @@
+name: AlphaPistonGrief
+version: 1.0.0
+main: ru.alphagrief.pistongrief.AlphaPistonGrief
+api-version: '1.21'
+depend: [WorldGuard]
+author: AlphaGrief
+description: Configurable cross-region piston movement for WorldGuard
+commands:
+  apg:
+    description: AlphaPistonGrief administration
+    usage: /apg reload
+    permission: alphapistongrief.admin
+permissions:
+  alphapistongrief.admin:
+    default: op
