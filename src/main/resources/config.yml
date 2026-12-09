@@ -1,0 +1,11 @@
+settings:
+  enabled: true
+  allow-extension-across-regions: true
+  allow-retraction-across-regions: true
+  only-cross-region: true
+  worlds: []
+
+messages:
+  prefix: '&6AlphaPistonGrief &8» &7'
+  reloaded: '&aКонфигурация перезагружена.'
+  no-permission: '&cНедостаточно прав.'
